@@ -24,7 +24,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.3",
     "@octokit/webhooks-types": "^7.6.1",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.6",
     "@types/unist": "^3.0.3",
     "@vitest/coverage-v8": "^5.0.5",
     "esbuild": "^0.28.2",
