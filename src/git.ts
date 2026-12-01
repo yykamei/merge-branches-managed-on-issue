@@ -188,7 +188,9 @@ const assertValidBranchName = async ({ exec }: Exec, name: string): Promise<void
   if (name.length === 0 || name.startsWith("-") || name.startsWith("+")) {
     throw new Error(`The branch name "${name}" is invalid`)
   }
-  const { exitCode } = await exec("git", ["check-ref-format", "--allow-onelevel", "--", name], {}, true)
+  // git check-ref-format does not accept the "--" end-of-options marker, and
+  // the check above already rejects names that begin with "-" or "+".
+  const { exitCode } = await exec("git", ["check-ref-format", "--allow-onelevel", name], {}, true)
   if (exitCode !== 0) {
     throw new Error(`The branch name "${name}" is invalid`)
   }
