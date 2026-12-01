@@ -25114,7 +25114,7 @@ var assertValidBranchName = async ({ exec: exec2 }, name) => {
   if (name.length === 0 || name.startsWith("-") || name.startsWith("+")) {
     throw new Error(`The branch name "${name}" is invalid`);
   }
-  const { exitCode } = await exec2("git", ["check-ref-format", "--allow-onelevel", "--", name], {}, true);
+  const { exitCode } = await exec2("git", ["check-ref-format", "--allow-onelevel", name], {}, true);
   if (exitCode !== 0) {
     throw new Error(`The branch name "${name}" is invalid`);
   }
