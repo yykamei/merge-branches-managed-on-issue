@@ -5,7 +5,7 @@ describe("getInputs", () => {
   let getInput: any
 
   beforeEach(() => {
-    vi.spyOn(core, "debug").mockImplementation(vi.fn)
+    vi.spyOn(core, "debug").mockImplementation(vi.fn())
     Object.defineProperty(process, "env", {
       value: { GITHUB_WORKSPACE: "/path/to/w" },
     })

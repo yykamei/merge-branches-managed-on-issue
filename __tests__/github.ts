@@ -6,7 +6,7 @@ describe("github", () => {
   const octokit: any = { graphql: vi.fn() }
 
   beforeAll(() => {
-    vi.spyOn(core, "debug").mockImplementation(vi.fn)
+    vi.spyOn(core, "debug").mockImplementation(vi.fn())
   })
 
   beforeEach(() => {
