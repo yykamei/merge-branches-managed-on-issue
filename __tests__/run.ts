@@ -7,7 +7,7 @@ import { run } from "../src/run"
 
 describe("run", () => {
   beforeAll(() => {
-    vi.spyOn(core, "debug").mockImplementation(vi.fn)
+    vi.spyOn(core, "debug").mockImplementation(vi.fn())
     vi.spyOn(inputs, "getInputs").mockImplementation(() => ({
       token: "token",
       issueNumber: 73,
